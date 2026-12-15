@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Clo$ing Bell · Friday, December 4, 2026</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#ecf0f6;color:#152438;font:16px/1.45 system-ui,sans-serif}main{max-width:920px;margin:auto;padding:16px}header,section,article{background:#fff;border-radius:16px;padding:clamp(12px,3vw,24px);margin:0 0 14px}header,.outlook{background:#132238;color:#fff}h1,h2,h3,p{margin:0 0 8px}h1{font-size:clamp(26px,6vw,42px)}h2{font-size:clamp(20px,5vw,28px)}h3{font-size:17px}small,.sub{color:#526479}header small,.outlook small{color:#d0deef}.grid,.split{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.grid article{min-width:0}.metric{font-size:24px;font-weight:750}.up{color:#12644f}.down{color:#a12840}.banner{background:#f8e9ed;padding:12px;border-radius:10px;margin:10px 0;font-weight:700}table{width:100%;border-collapse:collapse;font-size:clamp(12px,2.8vw,15px);font-variant-numeric:tabular-nums}th,td{padding:7px 4px;text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left;white-space:normal}tr:nth-child(even){background:#f0f4f8}img{display:block;width:100%;height:auto;margin:8px 0}a{color:#24567b}.label{font-weight:700;letter-spacing:.05em}footer{font-size:13px;padding:0 8px 12px}
+.banner.up{background:#e7f4ee}.section-chart{display:block;width:100%;height:auto;margin:8px 0}.split article{padding:0;margin:0}.price-detail{color:#526479;font-size:.84em}.spread{display:flex;justify-content:space-between;gap:12px}.watch a{font-weight:750}h3{margin-top:10px} .legend{margin-top:4px}.return-chart{margin:12px 0;font-variant-numeric:tabular-nums}.return-row{display:grid;grid-template-columns:minmax(95px,1.2fr) minmax(55px,1.4fr) minmax(47px,auto);align-items:center;gap:8px;padding:7px 8px;border-radius:6px;font-size:12px;break-inside:avoid}.return-row:nth-child(odd){background:#f2f6fa}.return-row>strong{text-align:right;white-space:nowrap}.return-name{display:block;color:#526479;font-size:10px;line-height:1.2}.return-plot svg{display:block;width:100%;height:20px}.unverified{color:#526479}.return-row strong{letter-spacing:.015em}.recovery-card .recovery-headline{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 10px;margin:2px 0 8px}.recovery-headline strong{font-size:clamp(28px,8vw,42px);letter-spacing:-.05em;line-height:1.1}.recovery-headline span{font-size:.9em;color:#405772}.recovery-track{height:7px;border-radius:10px;background:#e7edf4;overflow:hidden}.recovery-track span{display:block;height:100%;background:#12644f;border-radius:10px}.recovery-card .recovery-target{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;margin:8px 0 16px;font-size:.79em;color:#405772}.recovery-money{padding:12px;border-radius:12px;background:#f3f6fa}.recovery-money h3{margin:0}.recovery-chart{display:block;width:100%;height:auto;max-height:170px;margin-top:6px}.recovery-labels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;font-variant-numeric:tabular-nums}.recovery-labels div:nth-child(2){text-align:center}.recovery-labels div:last-child{text-align:right}.recovery-labels span,.recovery-streaks span{display:block;font-size:11px;line-height:1.3;color:#405772}.recovery-labels b{font-size:clamp(12px,3.7vw,17px)}.recovery-card .recovery-loss{margin:9px 0 0;font-size:.8em;color:#405772}.recovery-streaks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}.recovery-streaks b{display:block;font-size:1em}.recovery-card details{border-top:1px solid #dce4ee;padding:9px 0}
+.recovery-divider{border:0;border-top:1px solid #dce4ee;margin:0 0 9px}.recovery-card summary{cursor:pointer;color:#24567b;font-size:.85em;font-weight:700}.recovery-card small{font-size:.74em}
+@media(max-width:600px){.split{grid-template-columns:1fr} td,th{padding-left:4px;padding-right:4px} td:not(:first-child),th:not(:first-child){white-space:nowrap}}
+.closing-masthead{background:#fff;color:#102335;border:1px solid #d8e3e7;padding:clamp(16px,5.5vw,36px)}
+.closing-market,.closing-kicker{font-size:clamp(10px,2.65vw,13px);font-weight:800;letter-spacing:.11em}
+.closing-market{display:flex;align-items:center;gap:8px;color:#304656;margin-bottom:10px}
+.closing-market:before{content:"";width:4px;height:12px;border-radius:3px;background:#117557}
+.closing-kicker{color:#117557;margin-bottom:2px}
+.closing-masthead h1{font-size:clamp(28px,8.25vw,62px);line-height:1.05;letter-spacing:-.035em;margin:0 0 8px}
+.closing-masthead h1 span{color:#117557}
+.closing-masthead h1 .closing-dollar{color:inherit;font-size:.73em;line-height:1;vertical-align:baseline}
+.closing-byline{color:#117557;font-weight:750;font-size:clamp(15px,2.3vw,18px);margin:0 0 4px}
+.closing-masthead time{display:block;font-weight:800;font-size:clamp(13px,3.3vw,18px);padding-bottom:10px;border-bottom:1px solid #dce7ea}
+.closing-light{display:flex;align-items:center;gap:8px;margin:10px 0;padding:6px 9px;background:#faf4e4;color:#553b0f;border-radius:8px}
+.closing-signal{display:grid;flex:none;gap:3px;padding:4px 5px;border-radius:12px;background:#263648}
+.closing-signal i{width:7px;height:7px;border-radius:50%}
+.closing-signal i:nth-child(1){background:#785459}
+.closing-signal i:nth-child(2){background:#ffcf52}
+.closing-signal i:nth-child(3){background:#42675c}
+.closing-light span,.closing-light strong{display:block}
+.closing-light span{font-size:10px;font-weight:800;letter-spacing:.09em}
+.closing-light strong{font-size:clamp(12px,3vw,15px)}
+.closing-headline{font-weight:800;font-size:clamp(19px,4.8vw,29px);line-height:1.18}
+.closing-summary{margin:0;color:#415568}
+.closing-drivers{border:1px solid #d8e3e7;padding:clamp(16px,5.5vw,36px)}
+.closing-drivers ol{margin:0;padding-left:1.4em}
+.closing-drivers li{padding:9px 0 10px .25em}
+.closing-drivers li + li{border-top:1px solid #e4ecee}
+.closing-drivers li::marker{color:#117557;font-weight:800}
+.closing-drivers li:last-child{padding-bottom:0}
+.closing-drivers li p{margin:0 0 3px}
+
+.big-mover-group{border:1px solid #d8e3e7;border-radius:12px;padding:10px 12px;margin:10px 0}
+.big-mover-group h3{margin:0 0 2px}
+.big-mover-group ul{list-style:none;margin:0;padding:0}
+.big-mover-group li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:7px 0;line-height:1.35}
+.big-mover-group li+li{border-top:1px solid #e4ecee}
+.big-mover-group li>b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.big-mover-group li p{font-size:.85em;margin:2px 0 0;color:#405772}
+.big-mover-ticker,.big-mover-source{font-size:.8em}
+.big-mover-ticker{font-weight:700;white-space:nowrap}
+
+main > header.closing-masthead,main > section:not(.outlook),main > .grid > article{border:1px solid #d8e3e7;border-radius:14px}
+main > header.closing-masthead,main > section,main > .grid > article{margin-bottom:12px}
+main > section > h2{line-height:1.18}
+.chart-caption{color:#526479;font-size:.8em;margin:7px 0 0;line-height:1.35}
+.closing-footer{padding:0 2px 12px}
+.closing-footer details{border:1px solid #d8e3e7;background:#fff;border-radius:14px;padding:11px 13px}
+.closing-footer summary{font-weight:700;color:#24567b;cursor:pointer}
+.closing-source-list{padding-top:8px;overflow-wrap:anywhere}
+.closing-source-list p:last-child{margin-bottom:0}
+
+#wealth-risk-radar .rr-breadth-detail table{margin-top:6px}#wealth-risk-radar .rr-breadth-detail th{white-space:normal;line-height:1.2}
+
+#wealth-risk-radar .rr-date{margin-top:10px}
+#wealth-risk-radar .rr-status{color:#765312;background:#faf4e4;display:inline-block;padding:4px 9px;border-radius:6px;font-weight:750}
+#wealth-risk-radar .rr-card{margin:10px 0;padding:clamp(10px,3vw,16px);border:1px solid #d8e3e7;background:#fff;border-radius:12px;min-width:0;overflow-wrap:anywhere}
+#wealth-risk-radar .rr-card h3{margin:0 0 7px;font-size:1.04rem}
+#wealth-risk-radar .rr-kpi{font-size:1.9rem;line-height:1.15;font-weight:800;font-variant-numeric:tabular-nums;margin:2px 0 6px}
+#wealth-risk-radar .rr-chart{display:block;width:100%;height:auto;max-width:580px;margin:8px 0}
+#wealth-risk-radar .rr-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
+#wealth-risk-radar .rr-box{background:#f1f6f8;border-radius:8px;padding:8px}
+#wealth-risk-radar .rr-box b{display:block;font-size:clamp(15px,5vw,24px);font-variant-numeric:tabular-nums}
+#wealth-risk-radar .rr-box small{display:block}
+#wealth-risk-radar .rr-row{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-top:1px solid #e7edf1}
+#wealth-risk-radar .rr-row b{white-space:nowrap}
+#wealth-risk-radar .rr-bars{display:grid;gap:8px;margin:10px 0}
+#wealth-risk-radar .rr-bar-row{display:grid;grid-template-columns:minmax(74px,1fr) 1.2fr 41px;align-items:center;gap:7px;font-size:.78em}
+#wealth-risk-radar .rr-bar-row svg{width:100%;height:11px;display:block}
+#wealth-risk-radar .rr-bar-row strong{text-align:right;white-space:nowrap}
+.rr-plain{background:#e9f5ef;padding:12px;border-radius:9px;margin:12px 0}.rr-plain h3{margin:0 0 5px;font-size:1.04rem}.rr-plain p{margin:0}
+
+.sector-money-table th,.sector-money-table td{vertical-align:middle}
+.sector-money-table tbody th{font-weight:400}.sector-money-table tbody th a{white-space:nowrap}
+.sector-money-table td:nth-child(2){white-space:nowrap;font-variant-numeric:tabular-nums}
+.sector-gap{width:44%;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.sector-gap-track{position:relative;display:inline-block;vertical-align:middle;width:calc(100% - 5.1rem);height:9px;margin-right:.5rem}
+.sector-gap-track:before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:#8796a8}
+.sector-gap-track span{position:absolute;top:0;height:100%;border-radius:3px}
+.sector-gap strong{display:inline-block;min-width:4.4rem}
+@media(max-width:480px){.sector-gap-track{display:block;width:100%;margin:0 0 4px}.sector-gap{width:33%}}
+.mover-whisper{margin:4px 0 0;font-size:.8rem;line-height:1.35}.closing-disclosures{border-top:1px solid #d8e3e7;margin-top:18px;padding:14px 2px 0;color:#475569;font-size:.875rem;line-height:1.55}
+.closing-disclosures h2{margin:0 0 8px;color:#152438;font-size:1rem}
+.closing-disclosures p{margin:0 0 8px}
+.closing-disclosures .closing-rights{margin:14px 0 0}
+.closing-rights strong{color:#152438}
+.closing-byline a{color:inherit;text-decoration:underline;text-underline-offset:.16em}
+</style></head>
+<body><main>
+<header class="closing-masthead">
+  <p class="closing-market">S&amp;P 500 / U.S. EQUITIES</p>
+  <p class="closing-kicker">POST-MARKET BRIEF</p>
+  <h1 aria-label="The Closing Bell">The Clo<span class="closing-dollar">$</span>ing <span>Bell</span></h1>
+  <p class="closing-byline">By <a href="https://www.linkedin.com/in/atulafre/">Atul Afre</a></p>
+  <time datetime="2026-12-04">Friday, December 4, 2026</time>
+  <div class="closing-light">
+    <svg aria-hidden="true" focusable="false" width="24" height="42" viewBox="0 0 24 42" style="flex:none;display:block"><rect x="1" y="1" width="22" height="40" rx="10" fill="#263648"/><circle cx="12" cy="10.5" r="4" fill="#8c6064"/><circle cx="12" cy="21" r="4.5" fill="#ffcf52"/><circle cx="12" cy="31.5" r="4" fill="#54756b"/></svg>
+    <div><span>TRADER’S LIGHT</span><strong>YELLOW · SPY LOWER, SECTORS MIXED</strong></div>
+  </div>
+  <p class="closing-headline">Nvidia drags on the S&amp;P 500 as hiring stalls</p>
+  <p class="closing-summary"><em>Nvidia fell about 7.8% amid doubts about returns on AI spending, while U.S. payrolls unexpectedly slipped. The S&amp;P 500 lost 1.47%, even though most of its stocks rose.</em></p>
+</header>
+
+<section class="closing-drivers" aria-labelledby="closing-drivers-heading">
+  <h2 id="closing-drivers-heading">A day in 60 seconds</h2>
+  <ol>
+<li><p><strong>The chip selloff spread beyond Nvidia.</strong> Nvidia fell about 7.8% after Semafor reported a possible delay to its quarterly filing. Broadcom and AMD also fell about 8%. <a href="https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today">Kiplinger</a> · <a href="https://www.washingtonpost.com/business/2026/12/04/stocks-markets-bitcoin-rates-oil/b357e618-efa4-11f1-9a60-dca748881cec_story.html">AP via The Washington Post</a></p></li>
+<li><p><strong>OpenAI revenue concerns reached Oracle.</strong> The Wall Street Journal reported that OpenAI’s annualized revenue was roughly flat from the end of September through November. Data-center partner Oracle fell about 9.5%. <a href="https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today">Kiplinger</a></p></li>
+<li><p><strong>November payrolls slipped.</strong> U.S. employers shed 6,000 jobs in November, according to the Bureau of Labor Statistics. The unemployment rate was 4.0%. <a href="https://www.bls.gov/news.release/pdf/empsit.pdf">Bureau of Labor Statistics</a></p></li>
+<li><p><strong>Treasury yields eased after the jobs report.</strong> The 10-year yield fell to 5.01% from 5.07% just before the release. <a href="https://www.washingtonpost.com/business/2026/12/04/stocks-markets-bitcoin-rates-oil/b357e618-efa4-11f1-9a60-dca748881cec_story.html">AP via The Washington Post</a></p></li>
+<li><p><strong>A falling index masked wider participation.</strong> The S&amp;P 500 fell about 1.5% even though more of its stocks rose than fell. AP identified Nvidia as the largest drag. <a href="https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06">Associated Press</a></p></li>
+</ol>
+</section>
+
+<section aria-labelledby="session-glance-heading">
+<h2 id="session-glance-heading">The session at a glance</h2>
+<p class="banner down">SPX close-to-close · −1.47% (−108.91 points)</p>
+<aside class="session-outlook" aria-labelledby="session-outlook-heading" style="margin:16px 0;padding:14px 16px;background:#f4f7fa;border-radius:10px">
+<h3 id="session-outlook-heading" style="margin:0 0 10px"><span class="down">Bearish</span>. Low Confidence</h3>
+<p style="margin:0">SPX closed near its low, with potential support at the Nov. 27 low (7,211.46) and potential resistance at the Dec. 3 high (7,421.78).</p>
+</aside>
+<svg class="section-chart" style="max-width:470px;display:block;margin:12px auto" viewBox="0 0 420 246" role="img" aria-labelledby="spx-candle-title spx-candle-description">
+<title id="spx-candle-title">SPX daily candle for December 4, 2026</title>
+<desc id="spx-candle-description">Open 7,351.69, high 7,372.14, low 7,269.20, close 7,297.07. Potential resistance: December 3 high at 7,421.78. Potential support: November 27 low at 7,211.46. All values in index points.</desc>
+<line x1="20" x2="397" y1="28" y2="28" stroke="#a12840" stroke-dasharray="5 4"/>
+<text x="20" y="20" font-size="13" fill="#a12840">Potential resistance</text>
+<text x="397" y="20" text-anchor="end" font-size="13" fill="#a12840">Dec. 3 high 7,421.78</text>
+<line x1="20" x2="397" y1="42.27" y2="42.27" stroke="#708095" stroke-dasharray="2 4"/>
+<text x="397" y="56.27" text-anchor="end" font-size="11" fill="#415568">Dec. 3 close 7,405.98</text>
+<line x1="20" x2="397" y1="218" y2="218" stroke="#12644f" stroke-dasharray="5 4"/>
+<text x="20" y="238" font-size="13" fill="#12644f">Potential support</text>
+<text x="397" y="238" text-anchor="end" font-size="13" fill="#12644f">Nov. 27 low 7,211.46</text>
+<line x1="138" x2="138" y1="72.84" y2="165.84" stroke="#a12840" stroke-width="3"/>
+<rect x="113" y="91.32" width="50" height="49.34" rx="2" fill="#a12840"/>
+<path d="M 138 72.84 H 178" stroke="#415568"/><text x="185" y="76.84" font-size="13" fill="#415568">High 7,372.14</text>
+<path d="M 163 91.32 H 178" stroke="#415568"/><text x="185" y="95.32" font-size="13" fill="#415568">Open 7,351.69</text>
+<path d="M 163 140.66 H 178" stroke="#a12840"/><text x="185" y="144.66" font-size="13" fill="#a12840">Close 7,297.07</text>
+<path d="M 138 165.84 H 178" stroke="#415568"/><text x="185" y="169.84" font-size="13" fill="#415568">Low 7,269.20</text>
+</svg>
+<details><summary>SPX session prices</summary>
+<table><caption>Index levels in points</caption><thead><tr><th scope="col">Measure</th><th scope="col">Level</th></tr></thead><tbody><tr><th scope="row">Dec. 3 close</th><td>7,405.98</td></tr><tr><th scope="row">Open</th><td>7,351.69</td></tr><tr><th scope="row">High</th><td>7,372.14</td></tr><tr><th scope="row">Low</th><td>7,269.20</td></tr><tr><th scope="row">Close</th><td>7,297.07</td></tr></tbody></table>
+</details>
+<p class="sub">Open to close: −0.74% (−54.62 points) · <a href="https://ycharts.com/indices/%5ESPX/level">YCharts</a> · <a href="https://finance.yahoo.com/quote/%5EGSPC/history/">Yahoo Finance</a></p>
+</section>
+
+<section class="recovery-card" aria-labelledby="recovery-title">
+  <h2 id="recovery-title">Losing Streak, but Trending Upward</h2>
+  <p><strong class="down">Below the Nov. 11 peak</strong> · 16 trading sessions</p>
+  <p><strong class="up">Rebound since Nov. 20</strong> · 9 trading sessions</p>
+  <div class="recovery-headline"><strong class="up">54.5%</strong><span>of lost SPX points recovered</span></div>
+  <div class="recovery-track" role="progressbar" aria-label="SPX points recovered" aria-valuemin="0" aria-valuemax="100" aria-valuenow="54.5"><span style="width:54.5%"></span></div>
+  <p class="sub" style="margin:10px 0 14px">SPX closed at <strong>7,297.07</strong> on Dec. 4, recovering <strong>386.68</strong> of the <strong>708.99</strong> index points lost from the Nov. 11 peak (<strong>7,619.38</strong>) to the Nov. 20 trough (<strong>6,910.39</strong>). It remains <strong>322.31</strong> points below the peak. <a href="https://ycharts.com/indices/%5ESPX/level">SPX closing levels</a></p>
+  <details id="wealth-risk-radar" open>
+    <summary>Drawdown and Recovery</summary>
+    <div class="rr-drawdown">
+      <p style="margin-top:10px"><strong>Friday’s selloff stalled the rebound.</strong> SPX closed 4.23% below its Nov. 11 peak after recovering 54.5% of the peak-to-trough loss.</p>
+      <p class="sub">SPX daily closes · Nov. 11–Dec. 4, 2026</p>
+      <svg class="rr-chart" viewBox="0 0 440 182" role="img" aria-labelledby="spx-drawdown-title spx-drawdown-desc">
+<title id="spx-drawdown-title">SPX drawdown and rebound</title>
+<desc id="spx-drawdown-desc">Seventeen daily closes from November 11 through December 4, 2026. Peak 7,619.38 on November 11, trough 6,910.39 on November 20, and final close 7,297.07.</desc>
+<rect width="440" height="182" rx="10" fill="#f5f8fa"/>
+<path d="M22 37H418 M22 150H418" stroke="#a0b2c4" stroke-dasharray="4 4"/>
+<polygon points="22.00,37.00 46.75,41.30 71.50,46.20 96.25,69.32 121.00,81.44 145.75,84.14 170.50,107.69 195.25,150.00 195.25,37 22,37" fill="#f7e6eb"/>
+<polyline points="22.00,37.00 46.75,41.30 71.50,46.20 96.25,69.32 121.00,81.44 145.75,84.14 170.50,107.69 195.25,150.00" fill="none" stroke="#a12840" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="195.25,150.00 220.00,97.92 244.75,103.67 269.50,106.59 294.25,88.30 319.00,80.77 343.75,71.30 368.50,71.76 393.25,71.01" fill="none" stroke="#12644f" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="393.25,71.01 418.00,88.37" fill="none" stroke="#a12840" stroke-width="2.7" stroke-linecap="round"/>
+<circle cx="22" cy="37" r="4" fill="#a12840"/>
+<circle cx="195.25" cy="150.00" r="4" fill="#a12840"/>
+<circle cx="418.00" cy="88.37" r="4" fill="#a12840"/>
+<text x="22" y="23" font-size="12" font-weight="700" fill="#415568">Nov. 11 peak · 7,619.38</text>
+<text x="195.25" y="171" font-size="12" font-weight="700" text-anchor="middle" fill="#a12840">Nov. 20 trough · 6,910.39</text>
+<text x="412" y="108.37" font-size="12" font-weight="700" text-anchor="end" fill="#415568">Dec. 4 close · 7,297.07</text>
+</svg>
+      <div class="rr-pair">
+        <div class="rr-box"><small>Peak to trough</small><b class="down">−9.31%</b><small>708.99 points lost</small></div>
+        <div class="rr-box"><small>Still below the peak</small><b class="down">−4.23%</b><small>322.31 points below</small></div>
+      </div>
+      <p>SPX needs a <strong>4.42%</strong> gain from the Dec. 4 close to regain the peak.</p>
+      <small><a href="https://www.investing.com/indices/us-spx-500-historical-data">SPX historical closes</a></small>
+    </div>
+    <h3>What the indicators say about the drawdown</h3>
+    <div class="rr-card">
+      <h3>01 · Momentum since the Nov. 11 peak</h3>
+      <p><strong>SPX MACD ticked higher and stayed below zero.</strong> The histogram was still positive but narrowed on Friday.</p>
+      <p class="sub">SPX daily closes · MACD (12, 26, 9) · index points</p>
+      <svg class="rr-chart" viewBox="0 0 440 198" role="img" aria-labelledby="spx-macd-title spx-macd-desc">
+<title id="spx-macd-title">SPX MACD, November 11 through December 4, 2026</title>
+<desc id="spx-macd-desc">MACD and signal lines in index points, with bars showing their difference around zero.</desc>
+<rect width="440" height="198" rx="10" fill="#f5f8fa"/>
+<line x1="48" x2="408" y1="169.00" y2="169.00" stroke="#b8c7d5"/><text x="41" y="173.00" font-size="11" fill="#526479" text-anchor="end">-150</text>
+<line x1="48" x2="408" y1="126.71" y2="126.71" stroke="#b8c7d5"/><text x="41" y="130.71" font-size="11" fill="#526479" text-anchor="end">-100</text>
+<line x1="48" x2="408" y1="84.43" y2="84.43" stroke="#b8c7d5"/><text x="41" y="88.43" font-size="11" fill="#526479" text-anchor="end">-50</text>
+<line x1="48" x2="408" y1="42.14" y2="42.14" stroke="#b8c7d5" stroke-dasharray="4 4"/><text x="41" y="46.14" font-size="11" fill="#526479" text-anchor="end">0</text>
+<rect x="44.00" y="42.14" width="8" height="7.82" rx="1.5" fill="#d59da8"/>
+<rect x="66.50" y="42.14" width="8" height="2.71" rx="1.5" fill="#d59da8"/>
+<rect x="89.00" y="42.14" width="8" height="0.70" rx="1.5" fill="#d59da8"/>
+<rect x="111.50" y="42.14" width="8" height="6.91" rx="1.5" fill="#d59da8"/>
+<rect x="134.00" y="42.14" width="8" height="14.22" rx="1.5" fill="#d59da8"/>
+<rect x="156.50" y="42.14" width="8" height="18.60" rx="1.5" fill="#d59da8"/>
+<rect x="179.00" y="42.14" width="8" height="27.93" rx="1.5" fill="#d59da8"/>
+<rect x="201.50" y="42.14" width="8" height="46.17" rx="1.5" fill="#d59da8"/>
+<rect x="224.00" y="42.14" width="8" height="36.97" rx="1.5" fill="#d59da8"/>
+<rect x="246.50" y="42.14" width="8" height="30.55" rx="1.5" fill="#d59da8"/>
+<rect x="269.00" y="42.14" width="8" height="25.18" rx="1.5" fill="#d59da8"/>
+<rect x="291.50" y="42.14" width="8" height="13.51" rx="1.5" fill="#d59da8"/>
+<rect x="314.00" y="42.14" width="8" height="2.12" rx="1.5" fill="#d59da8"/>
+<rect x="336.50" y="32.97" width="8" height="9.17" rx="1.5" fill="#82b7a5"/>
+<rect x="359.00" y="25.74" width="8" height="16.41" rx="1.5" fill="#82b7a5"/>
+<rect x="381.50" y="21.04" width="8" height="21.11" rx="1.5" fill="#82b7a5"/>
+<rect x="404.00" y="24.36" width="8" height="17.79" rx="1.5" fill="#82b7a5"/>
+<polyline points="48.00,84.12 70.50,79.68 93.00,77.85 115.50,85.79 138.00,96.65 160.50,105.68 183.00,122.00 205.50,151.78 228.00,151.82 250.50,153.03 273.00,153.96 295.50,145.67 318.00,134.81 340.50,121.23 363.00,109.89 385.50,99.91 408.00,98.79" fill="none" stroke="#24567b" stroke-width="2.4" stroke-linejoin="round"/>
+<polyline points="48.00,76.30 70.50,76.98 93.00,77.15 115.50,78.88 138.00,82.44 160.50,87.08 183.00,94.07 205.50,105.61 228.00,114.85 250.50,122.49 273.00,128.78 295.50,132.16 318.00,132.69 340.50,130.40 363.00,126.30 385.50,121.02 408.00,116.57" fill="none" stroke="#906331" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="48.00" y="188" text-anchor="middle" fill="#526479" font-size="11">Nov. 11</text>
+<text x="205.50" y="188" text-anchor="middle" fill="#526479" font-size="11">Nov. 20</text>
+<text x="408.00" y="188" text-anchor="middle" fill="#526479" font-size="11">Dec. 4</text>
+</svg>
+      <p class="sub"><span style="color:#24567b">Blue · MACD</span> &nbsp; <span style="color:#906331">Dashed amber · Signal</span> &nbsp; Bars · Histogram</p>
+      <div class="rr-pair" style="grid-template-columns:repeat(3,minmax(0,1fr))">
+        <div class="rr-box"><small>MACD</small><b class="down">−66.98</b></div>
+        <div class="rr-box"><small>Signal</small><b>−88.01</b></div>
+        <div class="rr-box"><small>Histogram</small><b class="up">+21.03</b></div>
+      </div>
+      <small><a href="https://fred.stlouisfed.org/series/SP500">FRED closing history</a> · <a href="https://ycharts.com/indices/%5ESPX/level">Dec. 4 close</a></small>
+    </div>
+    <div class="rr-card">
+      <h3>02 · Market breadth since the Nov. 11 peak</h3>
+      <p class="rr-kpi up">+3.01%</p>
+      <p class="sub">RSP/SPY · change from Nov. 11 through Dec. 4</p>
+      <p><strong>Equal weight held up better.</strong> RSP fell 1.29% while SPY fell 4.18%, lifting the ratio from 0.2930 to 0.3019.</p>
+      <div class="rr-breadth-detail">
+        <svg class="section-chart" viewBox="0 0 440 194" role="img" aria-labelledby="breadth-chart-title breadth-chart-desc">
+<title id="breadth-chart-title">SPY and RSP performance since the Nov. 11 peak</title>
+<desc id="breadth-chart-desc">Percent change from the November 11 close for RSP, SPY, and their ratio. The ratio rose as RSP held up better than SPY.</desc>
+<line x1="44" x2="409" y1="168.00" y2="168.00" stroke="#cfdae6"/><text x="37" y="172.00" text-anchor="end" font-size="11" fill="#526479">-10%</text>
+<line x1="44" x2="409" y1="147.57" y2="147.57" stroke="#cfdae6"/><text x="37" y="151.57" text-anchor="end" font-size="11" fill="#526479">-8%</text>
+<line x1="44" x2="409" y1="127.14" y2="127.14" stroke="#cfdae6"/><text x="37" y="131.14" text-anchor="end" font-size="11" fill="#526479">-6%</text>
+<line x1="44" x2="409" y1="106.71" y2="106.71" stroke="#cfdae6"/><text x="37" y="110.71" text-anchor="end" font-size="11" fill="#526479">-4%</text>
+<line x1="44" x2="409" y1="86.29" y2="86.29" stroke="#cfdae6"/><text x="37" y="90.29" text-anchor="end" font-size="11" fill="#526479">-2%</text>
+<line x1="44" x2="409" y1="65.86" y2="65.86" stroke="#cfdae6" stroke-dasharray="3 4"/><text x="37" y="69.86" text-anchor="end" font-size="11" fill="#526479">0%</text>
+<line x1="44" x2="409" y1="45.43" y2="45.43" stroke="#cfdae6"/><text x="37" y="49.43" text-anchor="end" font-size="11" fill="#526479">2%</text>
+<line x1="44" x2="409" y1="25.00" y2="25.00" stroke="#cfdae6"/><text x="37" y="29.00" text-anchor="end" font-size="11" fill="#526479">4%</text>
+<polyline points="44.00,65.86 66.81,74.71 89.62,72.69 112.44,82.92 135.25,97.47 158.06,98.98 180.88,116.41 203.69,135.63 226.50,110.95 249.31,105.72 272.12,97.56 294.94,85.45 317.75,88.57 340.56,84.48 363.38,79.76 386.19,78.29 409.00,79.02" fill="none" stroke="#12644f" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="409.00" cy="79.02" r="3" fill="#12644f"/>
+<polyline points="44.00,65.86 66.81,69.47 89.62,73.17 112.44,92.56 135.25,102.65 158.06,105.66 180.88,124.93 203.69,159.96 226.50,116.30 249.31,121.01 272.12,123.81 294.94,108.19 317.75,102.01 340.56,93.77 363.38,94.02 386.19,93.59 409.00,108.51" fill="none" stroke="#24567b" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="409.00" cy="108.51" r="3" fill="#24567b"/>
+<polyline points="44.00,65.86 66.81,71.11 89.62,65.38 112.44,55.97 135.25,60.48 158.06,58.90 180.88,56.82 203.69,39.06 226.50,60.24 249.31,49.69 272.12,38.02 294.94,42.13 317.75,51.92 340.56,56.31 363.38,51.19 386.19,50.13 409.00,35.08" fill="none" stroke="#76538a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<circle cx="409.00" cy="35.08" r="3" fill="#76538a"/>
+<text x="44.00" y="188" text-anchor="middle" font-size="11" fill="#526479">Nov. 11</text>
+<text x="203.69" y="188" text-anchor="middle" font-size="11" fill="#526479">Nov. 20</text>
+<text x="409.00" y="188" text-anchor="middle" font-size="11" fill="#526479">Dec. 4</text>
+</svg>
+        <p class="sub"><span style="color:#12644f">Green · RSP</span> &nbsp; <span style="color:#24567b">Blue · SPY</span> &nbsp; <span style="color:#76538a">Dashed purple · RSP/SPY</span></p>
+        <table><caption>Adjusted closes and returns</caption><thead><tr><th scope="col">Series</th><th scope="col">Dec. 4 close</th><th scope="col">Day</th><th scope="col">Since Nov. 11</th></tr></thead><tbody><tr><th scope="row">RSP</th><td>$219.78</td><td><b class="down">−0.07%</b></td><td><b class="down">−1.29%</b></td></tr><tr><th scope="row">SPY</th><td>$728.08</td><td><b class="down">−1.50%</b></td><td><b class="down">−4.18%</b></td></tr><tr><th scope="row">RSP/SPY</th><td>0.3019</td><td><b class="up">+1.45%</b></td><td><b class="up">+3.01%</b></td></tr></tbody></table>
+      </div>
+      <p class="sub">RSP/SPY compares equal-weight and cap-weighted ETFs as a participation proxy. Five of 11 sector ETFs rose on Dec. 4.</p>
+    </div>
+    <div class="rr-card">
+      <h3>03 · Sector rotation on Dec. 4</h3>
+      <p class="rr-kpi down">+2.83 pp</p>
+      <p class="sub">Defensive basket’s lead · Dec. 4 close-to-close</p>
+      <svg class="rr-chart" viewBox="0 0 400 100" role="img" aria-labelledby="rotation-title rotation-desc">
+        <title id="rotation-title">Growth and defensive sector ETF returns</title>
+        <desc id="rotation-desc">Growth −2.16%. Defensive +0.68%. Daily returns from adjusted closes.</desc>
+        <rect width="400" height="100" rx="10" fill="#f5f8fa"/>
+        <line x1="225" y1="19" x2="225" y2="87" stroke="#8796a8" stroke-dasharray="3 3"/>
+        <text x="225" y="14" text-anchor="middle" fill="#526479" font-size="10">0%</text>
+        <text x="12" y="38" fill="#344b5e" font-size="12" font-weight="700">Growth</text><rect x="115.00" y="26" width="110.00" height="16" rx="4" fill="#a12840"/><text x="109.00" y="38" text-anchor="end" fill="#a12840" font-size="12">−2.16%</text>
+<text x="12" y="74" fill="#344b5e" font-size="12" font-weight="700">Defensive</text><rect x="225.00" y="62" width="34.58" height="16" rx="4" fill="#12644f"/><text x="265.58" y="74" text-anchor="start" fill="#12644f" font-size="12">+0.68%</text>
+      </svg>
+      <p><strong>Defensives held up as growth sold off.</strong> Over five sessions, the defensive lead was +0.25 pp.</p>
+      <p class="sub">Equal-weight baskets: growth uses XLK and XLC. Defensives use XLP, XLV, and XLU. Watch for a defensive lead above 2 percentage points over five sessions.</p>
+    </div>
+    <div class="rr-card">
+      <h3>04 · Credit conditions</h3>
+      <p class="sub">ICE BofA option-adjusted spreads · Dec. 3 observations available Dec. 4</p>
+      <div class="rr-pair"><div class="rr-box"><small>High yield</small><b>348 bps</b><small class="up">−29 bps weekly</small></div><div class="rr-box"><small>Investment grade</small><b>93 bps</b><small class="up">−6 bps weekly</small></div></div>
+      <p><strong>Credit spreads narrowed ahead of Friday’s equity selloff.</strong> Both benchmarks tightened from Nov. 26 to Dec. 3.</p>
+      <p class="sub">Watch for high-yield spreads to widen by 50 bps or more over 20 sessions.</p>
+      <small><a href="https://fred.stlouisfed.org/graph/?graph_id=1177453">High yield</a> · <a href="https://fred.stlouisfed.org/series/BAMLC0A0CM">Investment grade</a></small>
+    </div>
+    <div class="rr-card">
+      <h3>05 · Valuation during the drawdown</h3>
+      <p class="rr-kpi">17.5×</p>
+      <p class="sub">S&amp;P 500 forward 12-month P/E · FactSet Dec. 4 report, prior-close basis</p>
+      <div class="rr-bars" role="group" aria-label="Forward P/E compared with historical averages">
+        <div class="rr-bar-row"><span>Current</span><svg viewBox="0 0 220 11" aria-hidden="true"><rect width="175" height="11" rx="5" fill="#12644f"/></svg><strong>17.5×</strong></div>
+<div class="rr-bar-row"><span>5-year avg.</span><svg viewBox="0 0 220 11" aria-hidden="true"><rect width="197" height="11" rx="5" fill="#8a9aae"/></svg><strong>19.7×</strong></div>
+<div class="rr-bar-row"><span>10-year avg.</span><svg viewBox="0 0 220 11" aria-hidden="true"><rect width="191" height="11" rx="5" fill="#8a9aae"/></svg><strong>19.1×</strong></div>
+      </div>
+      <p><strong>The multiple sits below both historical averages.</strong> Since Sept. 30, the forward multiple fell from 19.0× to 17.5× while estimated forward earnings rose 4.8%.</p>
+      <p class="sub">Watch for the multiple to rise above its five-year average while earnings estimates fall.</p>
+      <small><a href="https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf#page=14">FactSet Earnings Insight · Dec. 4, 2026</a></small>
+    </div>
+      <div class="rr-plain">
+      <h3>Plain English</h3>
+      <p>SPX weakened on the session and remained below its sixty-three-session high, while equal-weight participation and credit did not deteriorate as sharply.</p>
+    </div>
+  </details>
+
+  <details id="bull-trap-watch">
+  <summary>Bull Trap Watch</summary>
+  <h3>5–10 session scenarios</h3>
+  <p><strong>On watch.</strong> SPX closed at <strong>7,297.07</strong>, 0.42 points below the Nov. 27 checkpoint and 70.19 points below its 200-day average. Watch for a reclaim or a test of the Nov. 25 closing low.</p>
+  <p>For SPX, a failed reclaim would be confirmed only if a move back above the reference is later lost; closing data alone cannot prove it.</p>
+  <svg class="section-chart" viewBox="0 0 558 263" role="img" aria-labelledby="bull-chart-title bull-chart-desc">
+<title id="bull-chart-title">Bull Trap Watch — SPX scenario levels</title>
+<desc id="bull-chart-desc">Seventeen S&amp;P 500 daily closes. The index fell from the Nov. 11 peak to the Nov. 20 trough, rebounded, and closed Dec. 4 just below the Nov. 27 checkpoint and below its 200-day average.</desc>
+<rect x="1" y="1" width="556" height="261" rx="12" fill="#f5f8fa"/>
+<path d="M22 30.00H365" stroke="#243d59" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 30.00 L379 29.00" fill="none" stroke="#243d59" stroke-width="1"/>
+<text x="385" y="27" font-size="13" font-weight="700" fill="#243d59">Nov. 11 peak</text>
+<text x="385" y="41" font-size="12" fill="#243d59">7,619.38 <tspan fill="#526479">(+322.31)</tspan></text>
+<path d="M22 82.54H365" stroke="#925814" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 82.54 L379 71.00" fill="none" stroke="#925814" stroke-width="1"/>
+<text x="385" y="69" font-size="13" font-weight="700" fill="#925814">Dec. 1–3 high</text>
+<text x="385" y="83" font-size="12" fill="#925814">7,427.36 <tspan fill="#526479">(+130.29)</tspan></text>
+<path d="M22 98.99H365" stroke="#76538a" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 98.99 L379 101.00" fill="none" stroke="#76538a" stroke-width="1"/>
+<text x="385" y="99" font-size="13" font-weight="700" fill="#76538a">200-day SMA</text>
+<text x="385" y="113" font-size="12" fill="#76538a">7,367.26 <tspan fill="#526479">(+70.19)</tspan></text>
+<path d="M22 118.08H365" stroke="#29608e" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 118.08 L379 132.00" fill="none" stroke="#29608e" stroke-width="1"/>
+<text x="385" y="130" font-size="13" font-weight="700" fill="#29608e">Nov. 27 checkpoint</text>
+<text x="385" y="144" font-size="12" fill="#29608e">7,297.49 <tspan fill="#526479">(+0.42)</tspan></text>
+<path d="M22 149.47H365" stroke="#426c81" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 149.47 L379 167.00" fill="none" stroke="#426c81" stroke-width="1"/>
+<text x="385" y="165" font-size="13" font-weight="700" fill="#426c81">Nov. 25 closing low</text>
+<text x="385" y="179" font-size="12" fill="#426c81">7,182.78 <tspan fill="#526479">(−114.29)</tspan></text>
+<path d="M22 224.00H365" stroke="#9f1b40" stroke-width="1" stroke-dasharray="3 4" opacity=".75"/>
+<path d="M365 224.00 L379 224.00" fill="none" stroke="#9f1b40" stroke-width="1"/>
+<text x="385" y="222" font-size="13" font-weight="700" fill="#9f1b40">Nov. 20 trough</text>
+<text x="385" y="236" font-size="12" fill="#9f1b40">6,910.39 <tspan fill="#526479">(−386.68)</tspan></text>
+<polyline points="28.00,30.00 48.06,37.38 68.12,45.79 88.19,85.49 108.25,106.30 128.31,110.93 148.38,151.37 168.44,224.00" fill="none" stroke="#a12840" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="168.44,224.00 188.50,134.58 208.56,144.46 228.62,149.47 248.69,118.08 268.75,105.15 288.81,88.88 308.88,89.68 328.94,88.39" fill="none" stroke="#12644f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.94,88.39 349.00,118.19" fill="none" stroke="#a12840" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28.00" cy="30.00" r="4" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="48.06" cy="37.38" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="68.12" cy="45.79" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="88.19" cy="85.49" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="108.25" cy="106.30" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="128.31" cy="110.93" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="148.38" cy="151.37" r="2.3" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="168.44" cy="224.00" r="4" fill="#a12840" stroke="white" stroke-width=".8"/>
+<circle cx="188.50" cy="134.58" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="208.56" cy="144.46" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="228.62" cy="149.47" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="248.69" cy="118.08" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="268.75" cy="105.15" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="288.81" cy="88.88" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="308.88" cy="89.68" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="328.94" cy="88.39" r="2.3" fill="#12644f" stroke="white" stroke-width=".8"/>
+<circle cx="349.00" cy="118.19" r="4" fill="#a12840" stroke="white" stroke-width=".8"/>
+<text x="28.00" y="248" font-size="12" fill="#526479" text-anchor="middle">Nov. 11</text>
+<text x="168.44" y="248" font-size="12" fill="#526479" text-anchor="middle">Nov. 20</text>
+<text x="349.00" y="248" font-size="12" fill="#526479" text-anchor="middle">Dec. 4</text>
+</svg>
+  <p class="sub">Dots mark daily SPX closes. Parentheses and scenario badges show distance from the Dec. 4 close in index points.</p>
+  <ul style="list-style:none;padding:0;margin:10px 0"><li style="display:flex;align-items:center;gap:12px;border-top:1px solid #e0e7f0;padding:9px 0"><span style="display:grid;place-content:center;flex:0 0 62px;min-height:62px;border-radius:50%;text-align:center;color:#fff;background:#855b13;font-size:12px;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums">+0.42<br>pts</span><span><strong>Stall</strong><br>Reclaims 7,297.49 but stays below the 200-day average at 7,367.26.</span></li>
+<li style="display:flex;align-items:center;gap:12px;border-top:1px solid #e0e7f0;padding:9px 0"><span style="display:grid;place-content:center;flex:0 0 62px;min-height:62px;border-radius:50%;text-align:center;color:#fff;background:#12644f;font-size:12px;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums">+322.31<br>pts</span><span><strong>Rebound</strong><br>Reclaims 7,367.26 and holds above 7,427.36. The Nov. 11 peak is the next upside reference.</span></li>
+<li style="display:flex;align-items:center;gap:12px;border-top:1px solid #e0e7f0;padding:9px 0"><span style="display:grid;place-content:center;flex:0 0 62px;min-height:62px;border-radius:50%;text-align:center;color:#fff;background:#a43f30;font-size:12px;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums">+70.19<br>pts</span><span><strong>Failed reclaim · Bull trap</strong><br>A move back above 7,367.26 fades and SPX closes below it again. Staying below the average without a reclaim would leave the rebound stalled.</span></li>
+<li style="display:flex;align-items:center;gap:12px;border-top:1px solid #e0e7f0;padding:9px 0"><span style="display:grid;place-content:center;flex:0 0 62px;min-height:62px;border-radius:50%;text-align:center;color:#fff;background:#8c193b;font-size:12px;font-weight:750;line-height:1.2;font-variant-numeric:tabular-nums">−386.68<br>pts</span><span><strong>Renewed selloff</strong><br>A close below the Nov. 25 low at 7,182.78 (114.29 points away) puts the Nov. 20 trough back in view.</span></li></ul>
+  <small><a href="https://www.investing.com/indices/us-spx-500-historical-data">SPX closes and highs</a> · <a href="https://fred.stlouisfed.org/series/SP500">SPX closing history for the 200-day average</a></small>
+</details>
+</section>
+
+<section aria-labelledby="spx-daily-returns-heading">
+  <h2 id="spx-daily-returns-heading">Daily return and breadth</h2>
+  <p class="sub">SPX · Nov. 11–Dec. 4 · Close-to-close returns for all 17 trading sessions</p>
+  <svg class="section-chart" style="max-width:620px;margin:12px auto" viewBox="0 0 520 474" role="img" aria-labelledby="spx-returns-title spx-returns-desc">
+<title id="spx-returns-title">SPX daily returns from November 11 through December 4, 2026</title>
+<desc id="spx-returns-desc">Nov 11 +1.31%; Nov 12 −0.35%; Nov 13 −0.40%; Nov 16 −1.92%; Nov 17 −1.03%; Nov 18 −0.23%; Nov 19 −2.02%; Nov 20 −3.70%; Nov 23 +4.73%; Nov 24 −0.50%; Nov 25 −0.25%; Nov 27 +1.60%; Nov 30 +0.65%; Dec 01 +0.81%; Dec 02 −0.04%; Dec 03 +0.06%; Dec 04 −1.47%.</desc>
+<rect width="520" height="474" rx="12" fill="#f5f8fa"/>
+<path d="M275 34V453" stroke="#8796a8" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="275" y="23" text-anchor="middle" font-size="12" fill="#526479">0%</text>
+<text x="18" y="52" fill="#415568" font-size="12">Nov 11</text>
+<rect x="275.00" y="41" width="45.82" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="52" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+1.31%</text>
+<text x="18" y="76" fill="#415568" font-size="12">Nov 12</text>
+<rect x="262.61" y="65" width="12.39" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="76" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.35%</text>
+<text x="18" y="100" fill="#415568" font-size="12">Nov 13</text>
+<rect x="260.83" y="89" width="14.17" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="100" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.40%</text>
+<text x="18" y="124" fill="#415568" font-size="12">Nov 16</text>
+<rect x="207.85" y="113" width="67.15" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="124" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−1.92%</text>
+<text x="18" y="148" fill="#415568" font-size="12">Nov 17</text>
+<rect x="239.11" y="137" width="35.89" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="148" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−1.03%</text>
+<text x="18" y="172" fill="#415568" font-size="12">Nov 18</text>
+<rect x="266.94" y="161" width="8.06" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="172" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.23%</text>
+<text x="18" y="196" fill="#415568" font-size="12">Nov 19</text>
+<rect x="204.37" y="185" width="70.63" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="196" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−2.02%</text>
+<text x="18" y="220" fill="#415568" font-size="12">Nov 20</text>
+<rect x="145.53" y="209" width="129.47" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="220" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−3.70%</text>
+<text x="18" y="244" fill="#415568" font-size="12">Nov 23</text>
+<rect x="275.00" y="233" width="165.51" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="244" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+4.73%</text>
+<text x="18" y="268" fill="#415568" font-size="12">Nov 24</text>
+<rect x="257.55" y="257" width="17.45" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="268" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.50%</text>
+<text x="18" y="292" fill="#415568" font-size="12">Nov 25</text>
+<rect x="266.10" y="281" width="8.90" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="292" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.25%</text>
+<text x="18" y="316" fill="#415568" font-size="12">Nov 27</text>
+<rect x="275.00" y="305" width="55.90" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="316" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+1.60%</text>
+<text x="18" y="340" fill="#415568" font-size="12">Nov 30</text>
+<rect x="275.00" y="329" width="22.66" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="340" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+0.65%</text>
+<text x="18" y="364" fill="#415568" font-size="12">Dec 1</text>
+<rect x="275.00" y="353" width="28.34" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="364" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+0.81%</text>
+<text x="18" y="388" fill="#415568" font-size="12">Dec 2</text>
+<rect x="273.61" y="377" width="1.39" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="388" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−0.04%</text>
+<text x="18" y="412" fill="#415568" font-size="12">Dec 3</text>
+<rect x="275.00" y="401" width="2.23" height="13" rx="3" fill="#12644f"/>
+<text x="502" y="412" text-anchor="end" fill="#12644f" font-weight="700" font-size="12">+0.06%</text>
+<rect x="11" y="421" width="498" height="23" rx="5" fill="#e8eef4"/>
+<text x="18" y="436" fill="#415568" font-size="12">Dec 4</text>
+<rect x="223.53" y="425" width="51.47" height="13" rx="3" fill="#a12840"/>
+<text x="502" y="436" text-anchor="end" fill="#a12840" font-weight="700" font-size="12">−1.47%</text>
+</svg>
+  <p><strong>Dec. 4 ETF breadth:</strong> RSP $219.78 (−0.07%) · SPY $728.08 (−1.50%) · RSP/SPY 0.3019 (+1.45%).</p>
+  <p>More S&amp;P 500 stocks rose than fell on Dec. 4, even as the index declined. <a href="https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06">Associated Press</a></p>
+  <p class="sub"><a href="https://www.investing.com/indices/us-spx-500-historical-data">SPX closing history</a></p>
+</section>
+<section aria-labelledby="closing-attribution-heading">
+  <h2 id="closing-attribution-heading">Who moved the index?</h2>
+  <p class="banner down">S&amp;P 500 · −1.47% (−108.91 points)</p>
+  <p><strong>The biggest holdings drove about 72% of the drop.</strong> Nvidia alone was an estimated 33.03-point drag, about 30% of the entire decline. More S&amp;P 500 stocks rose than fell, but the gains did not offset the losses in the largest holdings. <a href="https://apnews.com/article/3bc4ddd96bd53fd0f3b81dafae86ad06">AP market recap</a></p>
+  <figure style="margin:14px 0">
+    <figcaption style="margin-bottom:6px"><strong>Share of the Dec. 4 SPX decline</strong></figcaption>
+    <div role="img" aria-label="Top ten holdings accounted for an estimated 72 percent of the decline. The remaining holdings accounted for the residual 28 percent." style="display:flex;overflow:hidden;border-radius:8px;height:14px">
+      <span style="width:72.2707%;background:#a12840"></span><span style="flex:1;background:#dca9b5"></span>
+    </div>
+    <div style="display:flex;justify-content:space-between;gap:16px;margin-top:8px">
+      <div><strong>Top 10 holdings</strong><br><span class="down">−78.71 points</span> · ~72%</div>
+      <div style="text-align:right"><strong>Rest of the index</strong><br><span class="down">−30.20 points</span> · ~28%</div>
+    </div>
+  </figure>
+  <table><caption>Top 10 holdings by index weight · ranked by estimated point contribution</caption>
+    <thead><tr><th scope="col">Holding</th><th scope="col">Stock return</th><th scope="col">Est. SPX points</th></tr></thead>
+    <tbody><tr><th scope="row">Nvidia <small>· NVDA</small></th><td class="down">−7.81%</td><td class="down">−33.03</td></tr>
+<tr><th scope="row">Broadcom <small>· AVGO</small></th><td class="down">−7.82%</td><td class="down">−14.82</td></tr>
+<tr><th scope="row">Microsoft <small>· MSFT</small></th><td class="down">−3.66%</td><td class="down">−14.73</td></tr>
+<tr><th scope="row">Amazon <small>· AMZN</small></th><td class="down">−1.65%</td><td class="down">−4.85</td></tr>
+<tr><th scope="row">Tesla <small>· TSLA</small></th><td class="down">−3.32%</td><td class="down">−4.63</td></tr>
+<tr><th scope="row">Alphabet Class A <small>· GOOGL</small></th><td class="down">−2.17%</td><td class="down">−4.30</td></tr>
+<tr><th scope="row">Alphabet Class C <small>· GOOG</small></th><td class="down">−2.08%</td><td class="down">−3.30</td></tr>
+<tr><th scope="row">Apple <small>· AAPL</small></th><td class="down">−0.28%</td><td class="down">−1.66</td></tr>
+<tr><th scope="row">Meta Platforms Class A <small>· META</small></th><td class="down">−0.29%</td><td class="down">−0.46</td></tr>
+<tr><th scope="row">Eli Lilly <small>· LLY</small></th><td class="up">+2.38%</td><td class="up">+3.07</td></tr></tbody>
+  </table>
+  <div class="rr-plain">
+    <h3>Plain English</h3>
+    <p><strong>The biggest holdings drove the selloff, and the rest added to it.</strong> The top ten accounted for about 72% of the drop, subtracting 1.06 percentage points. The rest of the index subtracted another 0.41 percentage points. More S&amp;P 500 stocks rose than fell, but gains among the remaining holdings were too small, once weighted, to offset their losers. The decline was concentrated at the top, with a smaller net drag from the rest.</p>
+  </div>
+  <p class="sub">Attribution estimates are from the archived December 4 briefing. The rest of the index is the total SPX move minus the top-ten estimate. Alphabet’s two share classes are separate holdings. The exact count of advancing stocks is unavailable.</p>
+</section>
+<section aria-labelledby="sector-money-heading">
+  <h2 id="sector-money-heading">Where the money went</h2>
+  <p class="sub">Dec. 4 sector ETF returns. The center line marks the SPX benchmark (−1.47%). Bars show the gap versus SPX in percentage points.</p>
+  <table class="sector-money-table">
+    <caption>Sector performance relative to SPX</caption>
+    <thead><tr><th scope="col">Sector ETF</th><th scope="col">Daily return</th><th scope="col">Gap vs. SPX</th></tr></thead>
+    <tbody><tr><th scope="row">Health care (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-health-care-select-sector-spdr-etf-xlv">XLV</a>)</th><td class="up">+1.57%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:46.0000%;background:#12644f"></span></div><strong class="up">+3.04 pp</strong></td></tr>
+<tr><th scope="row">Real estate (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-real-estate-select-sector-spdr-etf-xlre">XLRE</a>)</th><td class="up">+1.07%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:38.4872%;background:#12644f"></span></div><strong class="up">+2.54 pp</strong></td></tr>
+<tr><th scope="row">Consumer staples (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-consumer-staples-select-sector-spdr-etf-xlp">XLP</a>)</th><td class="up">+1.00%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:37.4637%;background:#12644f"></span></div><strong class="up">+2.47 pp</strong></td></tr>
+<tr><th scope="row">Materials (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-materials-select-sector-spdr-etf-xlb">XLB</a>)</th><td class="up">+0.75%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:33.5846%;background:#12644f"></span></div><strong class="up">+2.22 pp</strong></td></tr>
+<tr><th scope="row">Energy (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-energy-select-sector-spdr-etf-xle">XLE</a>)</th><td class="up">+0.13%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:24.1984%;background:#12644f"></span></div><strong class="up">+1.60 pp</strong></td></tr>
+<tr><th scope="row">Financials (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-financial-select-sector-spdr-etf-xlf">XLF</a>)</th><td class="down">−0.27%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:18.2568%;background:#12644f"></span></div><strong class="up">+1.21 pp</strong></td></tr>
+<tr><th scope="row">Utilities (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-utilities-select-sector-spdr-etf-xlu">XLU</a>)</th><td class="down">−0.54%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:14.1301%;background:#12644f"></span></div><strong class="up">+0.93 pp</strong></td></tr>
+<tr><th scope="row">Communication services (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-communication-services-select-sector-spdr-etf-xlc">XLC</a>)</th><td class="down">−0.55%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:13.9057%;background:#12644f"></span></div><strong class="up">+0.92 pp</strong></td></tr>
+<tr><th scope="row">Consumer discretionary (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-consumer-discretionary-select-sector-spdr-etf-xly">XLY</a>)</th><td class="down">−0.68%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:11.9878%;background:#12644f"></span></div><strong class="up">+0.79 pp</strong></td></tr>
+<tr><th scope="row">Industrials (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-industrial-select-sector-spdr-etf-xli">XLI</a>)</th><td class="down">−0.96%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:50.0000%;width:7.7679%;background:#12644f"></span></div><strong class="up">+0.51 pp</strong></td></tr>
+<tr><th scope="row">Technology (<a href="https://www.ssga.com/us/en/individual/etfs/state-street-technology-select-sector-spdr-etf-xlk">XLK</a>)</th><td class="down">−3.76%</td><td class="sector-gap"><div class="sector-gap-track" aria-hidden="true"><span style="left:15.3524%;width:34.6476%;background:#a12840"></span></div><strong class="down">−2.29 pp</strong></td></tr></tbody>
+  </table>
+  <div class="rr-plain">
+    <h3>Plain English</h3>
+    <p><strong>Technology was the only sector ETF to trail SPX.</strong> XLK fell 3.76% while health care led at +1.57%. 5 of 11 sector ETFs rose, and 10 beat the index.</p>
+  </div>
+  <p class="sub">Bars show sector ETF price performance based on adjusted closes. <a href="https://www.investing.com/indices/us-spx-500-historical-data">SPX benchmark</a></p>
+</section>
+<section id="biggest-movers" aria-labelledby="biggest-movers-title">
+  <h2 id="biggest-movers-title">Biggest movers</h2>
+  <p class="sub">Selected U.S.-listed companies from the Dec. 4 briefing · close-to-close returns</p>
+  <div class="big-mover-group"><h3 class="down">Losers</h3><ul style="list-style:none;padding:0;margin:0"><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Freedom Holding (<a href="https://stockanalysis.com/stocks/frhc/">FRHC</a>)<p class="sub" style="margin:3px 0 0">1.4M shares · Close $131.01</p><p class="sub mover-whisper">The SEC charged Freedom Holding and its CEO with fraud. <a href="https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud">SEC</a></p></div><b class="down" style="white-space:nowrap">−25.40%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Cerebras (<a href="https://stockanalysis.com/stocks/cbrs/">CBRS</a>)<p class="sub" style="margin:3px 0 0">14.8M shares · Close $105.36</p><p class="sub mover-whisper">Led losses among the AI-chip and cloud stocks in the session recap. <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026">Stock Titan</a></p></div><b class="down" style="white-space:nowrap">−17.71%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>CoreWeave (<a href="https://stockanalysis.com/stocks/crwv/">CRWV</a>)<p class="sub" style="margin:3px 0 0">53.8M shares · Close $47.94</p><p class="sub mover-whisper">The AI cloud provider fell amid renewed questions about OpenAI revenue and spending. <a href="https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today">Kiplinger</a></p></div><b class="down" style="white-space:nowrap">−12.23%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Nebius (<a href="https://stockanalysis.com/stocks/nbis/">NBIS</a>)<p class="sub" style="margin:3px 0 0">28.5M shares · Close $101.65</p><p class="sub mover-whisper">Fell alongside CoreWeave as AI cloud providers came under pressure. <a href="https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today">Kiplinger</a></p></div><b class="down" style="white-space:nowrap">−11.49%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Celestica (<a href="https://stockanalysis.com/stocks/cls/">CLS</a>)<p class="sub" style="margin:3px 0 0">2.9M shares · Close $205.10</p><p class="sub mover-whisper">The server hardware supplier fell in the broader selloff in AI infrastructure stocks. <a href="https://www.quiverquant.com/news/Why%20Celestica%20%28CLS%29%20Stock%20Is%20Down%20Today">Quiver Quantitative</a></p></div><b class="down" style="white-space:nowrap">−10.90%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>IonQ (<a href="https://stockanalysis.com/stocks/ionq/">IONQ</a>)<p class="sub" style="margin:3px 0 0">74.8M shares · Close $30.99</p><p class="sub mover-whisper">Gave back part of Thursday’s 20.32% rally in quantum-computing stocks. <a href="https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/">The Motley Fool</a></p></div><b class="down" style="white-space:nowrap">−10.54%</b></li></ul></div>
+  <div class="big-mover-group"><h3 class="up">Gainers</h3><ul style="list-style:none;padding:0;margin:0"><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>DocuSign (<a href="https://stockanalysis.com/stocks/docu/">DOCU</a>)<p class="sub" style="margin:3px 0 0">10.1M shares · Close $88.28</p><p class="sub mover-whisper">Raised its full-year outlook after reporting quarterly results. <a href="https://finpulze.com/movers/2026-12-04/">FinPulze</a></p></div><b class="up" style="white-space:nowrap">+15.07%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Fortinet (<a href="https://stockanalysis.com/stocks/ftnt/">FTNT</a>)<p class="sub" style="margin:3px 0 0">9.8M shares · Close $178.25</p><p class="sub mover-whisper">Extended the cybersecurity rally after U.S. agencies urged faster upgrades to quantum-resistant encryption. <a href="https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf">AP</a></p></div><b class="up" style="white-space:nowrap">+8.31%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Akamai (<a href="https://stockanalysis.com/stocks/akam/">AKAM</a>)<p class="sub" style="margin:3px 0 0">9.1M shares · Close $108.82</p><p class="sub mover-whisper">Rose after HSBC upgraded the stock from Hold to Buy. <a href="https://finance.yahoo.com/markets/stocks/articles/akamai-stock-20-week-hsbc-145259718.html">Yahoo Finance</a></p></div><b class="up" style="white-space:nowrap">+7.28%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Ulta Beauty (<a href="https://stockanalysis.com/stocks/ulta/">ULTA</a>)<p class="sub" style="margin:3px 0 0">1.1M shares · Close $673.89</p><p class="sub mover-whisper">Raised its full-year guidance after quarterly sales and earnings exceeded its expectations. <a href="https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/ulta-ex99d1.htm">SEC filing</a></p></div><b class="up" style="white-space:nowrap">+5.88%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Ford (<a href="https://stockanalysis.com/stocks/f/">F</a>)<p class="sub" style="margin:3px 0 0">76.7M shares · Close $11.98</p><p class="sub mover-whisper">Rose after Morgan Stanley upgraded Ford to Overweight and raised its target to $15. <a href="https://www.benzinga.com/quote/f/price-targets">Benzinga</a></p></div><b class="up" style="white-space:nowrap">+5.83%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>CooperCompanies (<a href="https://stockanalysis.com/stocks/coo/">COO</a>)<p class="sub" style="margin:3px 0 0">5.4M shares · Close $61.06</p><p class="sub mover-whisper">Reported a 37% rise in quarterly GAAP diluted earnings per share. <a href="https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/cooperq42026pressrelease.htm">SEC filing</a></p></div><b class="up" style="white-space:nowrap">+5.68%</b></li></ul></div>
+  <div class="rr-plain">
+    <h3>Plain English</h3>
+    <p><strong>AI names sold off together, while some earnings winners bucked the drop.</strong> Cerebras, CoreWeave, and Nebius all fell more than 11%. DocuSign rose 15.07% after raising its full-year outlook. Freedom Holding’s 25.40% decline came alongside a separate SEC enforcement announcement.</p>
+  </div>
+  <p class="sub">Returns and the stock selection come from the archived December 4 briefing. Close and share volume are for the Dec. 4 session. Linked reporting provides context where verified.</p>
+</section>
+<section id="most-active" aria-labelledby="most-active-title">
+  <h2 id="most-active-title">Most active U.S.-listed stocks</h2>
+  <p class="sub">Dec. 4 · Market cap of at least $10 billion · Ranked by shares traded in the source screen</p>
+  <div class="big-mover-group"><ul style="list-style:none;padding:0;margin:0"><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Nvidia (<a href="https://stockanalysis.com/stocks/nvda/">NVDA</a>)<p class="sub" style="margin:3px 0 0">335.0M shares · Close $138.81 · Market cap $3.35T</p><p class="sub mover-whisper">Fell after Semafor reported a possible delay to its quarterly filing. <a href="https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today">Kiplinger</a></p></div><b class="down" style="white-space:nowrap">−7.81%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Anthropic (<a href="https://stockanalysis.com/stocks/ant/">ANT</a>)<p class="sub" style="margin:3px 0 0">183.6M shares · Close $126.00 · Market cap $1.68T</p><p class="sub mover-whisper">Rose after Nasdaq announced it would join the Nasdaq-100 on Dec. 21. <a href="https://ir.nasdaq.com/node/111401/pdf#page=1">Nasdaq</a></p></div><b class="up" style="white-space:nowrap">+4.10%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Sandisk (<a href="https://stockanalysis.com/stocks/sndk/">SNDK</a>)<p class="sub" style="margin:3px 0 0">152.8M shares · Close $102.46 · Market cap $116.6B</p><p class="sub mover-whisper">Recovered from early weakness after Goldman cut its price target and Kioxia filed for a U.S. listing. <a href="https://www.nasdaq.com/articles/stock-market-today-dec-4-sandisk-rises-despite-goldman-sachs-target-cut-and-competition">Nasdaq</a></p></div><b class="up" style="white-space:nowrap">+1.33%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Intel (<a href="https://stockanalysis.com/stocks/intc/">INTC</a>)<p class="sub" style="margin:3px 0 0">109.1M shares · Close $58.51 · Market cap $311.0B</p><p class="sub mover-whisper">Fell alongside Nvidia and Broadcom in the broad chip selloff. <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026">Stock Titan</a></p></div><b class="down" style="white-space:nowrap">−7.22%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Ford (<a href="https://stockanalysis.com/stocks/f/">F</a>)<p class="sub" style="margin:3px 0 0">76.5M shares · Close $11.98 · Market cap $47.8B</p><p class="sub mover-whisper">Rose after Morgan Stanley upgraded Ford to Overweight and raised its target to $15. <a href="https://www.benzinga.com/quote/f/price-targets">Benzinga</a></p></div><b class="up" style="white-space:nowrap">+5.83%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Grab Holdings (<a href="https://stockanalysis.com/stocks/grab/">GRAB</a>)<p class="sub" style="margin:3px 0 0">74.5M shares · Close $2.79 · Market cap $11.3B</p><p class="sub mover-whisper">Closed lower on heavy share turnover. No company-specific trigger was confirmed. <a href="https://www.investing.com/equities/grab-holdings-historical-data">Trading history</a></p></div><b class="down" style="white-space:nowrap">−1.41%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>IonQ (<a href="https://stockanalysis.com/stocks/ionq/">IONQ</a>)<p class="sub" style="margin:3px 0 0">72.8M shares · Close $30.99 · Market cap $14.3B</p><p class="sub mover-whisper">Gave back part of Thursday’s 20.32% rally in quantum-computing stocks. <a href="https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-ionq-jumps-on-u-s-agency-push-for-faster-post-quantum-encryption-upgrades/">The Motley Fool</a></p></div><b class="down" style="white-space:nowrap">−10.54%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>SpaceX (<a href="https://stockanalysis.com/stocks/spcx/">SPCX</a>)<p class="sub" style="margin:3px 0 0">70.2M shares · Close $132.01 · Market cap $1.79T</p><p class="sub mover-whisper">Fell after Tesla’s chair said the companies had yet to reach a merger agreement. <a href="https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5067619">Investing.com</a></p></div><b class="down" style="white-space:nowrap">−4.85%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>Strategy (<a href="https://stockanalysis.com/stocks/mstr/">MSTR</a>)<p class="sub" style="margin:3px 0 0">62.1M shares · Close $64.40 · Market cap $27.4B</p><p class="sub mover-whisper">Slid as bitcoin fell below $50,000 and pressure mounted on Strategy’s bitcoin holdings. <a href="https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd">AP</a></p></div><b class="down" style="white-space:nowrap">−9.24%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>SoFi Technologies (<a href="https://stockanalysis.com/stocks/sofi/">SOFI</a>)<p class="sub" style="margin:3px 0 0">60.9M shares · Close $12.94 · Market cap $16.8B</p><p class="sub mover-whisper">Closed near its session low. No company-specific trigger was confirmed. <a href="https://finance.yahoo.com/quote/SOFI/history/">Trading history</a></p></div><b class="down" style="white-space:nowrap">−4.01%</b></li></ul></div>
+  <div class="rr-plain"><h3>Plain English</h3><p><strong>Nvidia led share volume and fell 7.81%.</strong> Intel also fell, while Anthropic and Sandisk rose despite heavy trading. The busiest names moved in both directions.</p></div>
+  <p class="sub"><a href="https://marketcrew.ai/screener/most-active">MarketCrew volume and market-cap screen</a> · Dec. 4, 2026 close</p>
+</section>
+<section id="unusual-volume" aria-labelledby="unusual-volume-title">
+  <h2 id="unusual-volume-title">Unusual Volume &amp; Early Signals</h2>
+  <p class="sub">Dec. 4 · Selected U.S.-listed stocks ranked by volume relative to their own recent trading</p>
+  <div class="big-mover-group"><ul style="list-style:none;padding:0;margin:0"><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>BriaCell Therapeutics (<a href="https://stockanalysis.com/stocks/bctx/history/">BCTX</a>)
+    <p class="sub" style="margin:3px 0 0"><strong>47.7× typical volume</strong> · Close $2.29</p>
+    <p class="sub" style="margin:3px 0 0">3.46M shares vs. 72.6K typical</p>
+    <p class="sub mover-whisper">Priced a public offering of 3.2 million common shares at $2.00 each. <a href="https://www.globenewswire.com/de/news-release/2026/12/04/3415348/0/en/briacell-therapeutics-announces-pricing-of-public-offering.html">Company release</a></p></div><b class="down" style="white-space:nowrap">−28.66%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>ChargePoint (<a href="https://stockanalysis.com/stocks/chpt/history/">CHPT</a>)
+    <p class="sub" style="margin:3px 0 0"><strong>11.7× typical volume</strong> · Close $9.40</p>
+    <p class="sub" style="margin:3px 0 0">9.36M shares vs. 800.8K typical</p>
+    <p class="sub mover-whisper">Reported its first quarter of positive adjusted EBITDA. <a href="https://investors.chargepoint.com/news/news-details/2026/ChargePoint-Reports-Third-Quarter-Fiscal-Year-2027-Financial-Results/default.aspx">ChargePoint earnings</a></p></div><b class="up" style="white-space:nowrap">+11.37%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>ALPS Group (<a href="https://stockanalysis.com/stocks/alps/history/">ALPS</a>)
+    <p class="sub" style="margin:3px 0 0"><strong>7.5× typical volume</strong> · Close $0.50</p>
+    <p class="sub" style="margin:3px 0 0">274.5K shares vs. 36.5K typical</p>
+    <p class="sub mover-whisper">Volume was elevated against a small typical share count. No company-specific trigger was confirmed.</p></div><b class="up" style="white-space:nowrap">+4.54%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>DocuSign (<a href="https://stockanalysis.com/stocks/docu/history/">DOCU</a>)
+    <p class="sub" style="margin:3px 0 0"><strong>4.3× typical volume</strong> · Close $88.28</p>
+    <p class="sub" style="margin:3px 0 0">10.13M shares vs. 2.33M typical</p>
+    <p class="sub mover-whisper">Raised full-year revenue and recurring revenue guidance after reporting results. <a href="https://investor.docusign.com/news-and-events/press-releases/news-details/2026/Docusign-Announces-Third-Quarter-Fiscal-2027-Financial-Results-Company-Increases-Fiscal-Year-2027-Guidance-for-Revenue-ARR-and-IAMs-Percentage-of-Total-ARR/default.aspx">DocuSign earnings</a></p></div><b class="up" style="white-space:nowrap">+15.07%</b></li><li style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-top:1px solid #e0e7f0"><div>SentinelOne (<a href="https://stockanalysis.com/stocks/s/history/">S</a>)
+    <p class="sub" style="margin:3px 0 0"><strong>3.7× typical volume</strong> · Close $31.89</p>
+    <p class="sub" style="margin:3px 0 0">41.98M shares vs. 11.31M typical</p>
+    <p class="sub mover-whisper">Reported results above guidance, including 22% revenue growth. <a href="https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm">SEC filing</a></p></div><b class="up" style="white-space:nowrap">+19.98%</b></li></ul></div>
+  <div class="rr-plain"><h3>Plain English</h3><p><strong>Heavy trading accompanied moves in both directions.</strong> BriaCell fell on 47.7× typical volume after pricing a share offering. ChargePoint rose on 11.7× typical volume after reporting its first quarter of positive adjusted EBITDA.</p></div>
+  <p class="sub">Relative volume is Dec. 4 share volume divided by the median of the prior 20 full-length sessions. The Nov. 27 half-day is excluded. Prices and volumes are split-adjusted.</p>
+</section>
+<section class="outlook" aria-labelledby="closing-outlook-title">
+  <h2 id="closing-outlook-title">What would change the outlook?</h2>
+  <p><strong>The rebound stalled. A broader breakdown remains unconfirmed.</strong> SPX lost 1.47%, and the largest ten holdings accounted for an estimated 72% of the decline. More index constituents rose than fell. Credit spreads narrowed through Thursday, so they do not yet tell us how credit reacted to Friday’s selloff.</p>
+  <p><strong class="up">What would improve it.</strong> A sustained reclaim of the 200-day average at <strong>7,367.26</strong>, followed by a move above the Dec. 1–3 high at <strong>7,427.36</strong>, would carry more weight if growth stocks recovered and participation broadened.</p>
+  <p><strong class="down">What would worsen it.</strong> A break below Friday’s low at <strong>7,269.20</strong> would put the Nov. 25 closing low at <strong>7,182.78</strong> in view. More stocks making new lows and widening high-yield spreads would make the selloff look broader.</p>
+  <p><strong>Confidence stays low.</strong> VIX closed at <strong>21.67</strong>, up <strong>17.4%</strong>. Options priced in larger swings, and volatility alone doesn’t tell us which way the index will move. <a href="https://www.cboe.com/tradable-products/vix">Cboe VIX</a></p>
+</section>
+
+<footer class="closing-footer"><details><summary>Sources and methodology</summary>
+  <div class="closing-source-list"><p><b>Market data fetched</b> · 2026-12-06T22:26:02.102103+00:00</p>
+  <p>SPY proxies the S&amp;P 500. RSP/SPY proxies equal-weight participation. HYG/IEF is sensitive to both credit and duration. This report provides general market information.</p></div>
+  <p><b>Coverage</b> · SPX index history, ETF and stock bars, and separately cited news, credit, valuation, volatility, and activity data. Index attribution is estimated. Positioning and options flow are unavailable.</p>
+</details>
+<div class="closing-disclosures" aria-labelledby="closing-disclosures-title">
+  <h2 id="closing-disclosures-title">Important Disclosures</h2>
+  <p><em>The Closing Bell</em> provides general market commentary for informational and educational purposes. It does not provide personalized investment advice or recommend buying, selling, or holding any security. Market signals and watch levels are analytical observations and should be only one input in your own research.</p>
+  <p>Market data may be delayed, incomplete, or revised. Views reflect conditions at the time of publication and may change. Investing and trading involve risk, including loss of principal. Past performance does not guarantee future results.</p>
+  <p class="closing-rights"><strong>© 2026 <a href="https://www.linkedin.com/in/atulafre/">Atul Afre</a>. All rights reserved.</strong> Except as permitted by law, prior written permission is required to reproduce, republish, or redistribute the original commentary and graphics in <em>The Closing Bell</em>. Third-party market data and materials remain subject to their providers’ terms.</p>
+</div>
+</footer>
+</main></body></html>
